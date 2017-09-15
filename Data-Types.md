@@ -21,7 +21,7 @@ Generally, shapes in SARPy are represented by a `Shape`  object. This object is 
 Included representations are:
 * **Bitmaps** (type: `type_bitmap`): a bitmap is the basic, complete representation of a binary image. It is stored as a [NumPy 2D array](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.html), where each value represents a bit and can be solved to True or False.
 * **Parametric Contour** (type: `type_contour`): [group3 add details]
-* **Point Set** (type: `type_point_set`): [group1 add details]
+* **Point Set** (type: `type_point_set`): a point set is a set with the coordinates of pixels in the direct neighborhood of the object in a binary image, and it can be 4- or 8-neighborhood. It is stored as a [NumPy 2D array](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.html), where the first column stored the line indexes (or x coordinates) and the second column stored the column indexes (or y coordinates) of the pixels. 
 * **Landmarks** (type: `type_landmarks`): [add details]
 * **Complex Contour** (type: `type_complex_contour`): [add details]
 * **Polar Complex Contour** (type: `type_polar_contour`): [add details]
